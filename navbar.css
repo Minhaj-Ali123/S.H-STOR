@@ -1,0 +1,163 @@
+/* ===== ROOT ===== */
+:root {
+  --primary: #ff7a00;
+  --secondary: #ffb703;
+  --dark: #111;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  z-index: 1000;
+}
+
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0.8rem 1rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+}
+/* ===== LOGO ===== */
+.logo {
+  font-size: 1.7rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, #ff7a00, #ffb703, #ff006e);
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.logo:hover {
+  background-position: right;
+  text-shadow: 0 0 15px rgba(255,122,0,0.6);
+}
+
+/* ===== SEARCH ===== */
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #f7f7f7;
+  border-radius: 40px;
+  padding: 0.3rem;
+  transition: 0.4s;
+}
+
+.search-bar {
+  border: none;
+  background: transparent;
+  padding: 0.6rem 1rem;
+  width: 100%;
+  font-size: 0.95rem;
+}
+
+.search-bar:focus {
+  outline: none;
+}
+.search-icon {
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray);
+}
+/* SEARCH BUTTON */
+.search-btn {
+  background: linear-gradient(135deg, #ff7a00, #ffb703);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(255,122,0,0.4);
+}
+/* ===== DESKTOP ICONS ===== */
+.nav-icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.4rem;
+}
+
+.nav-icons a {
+  color: #222;
+  font-size: 1.35rem;
+  transition: 0.3s;
+}
+
+.nav-icons a:hover {
+  color: var(--primary);
+  transform: translateY(-4px) scale(1.15);
+}
+.icon {
+  font-size: 1.3rem;
+  text-decoration: none;
+  color: var(--text);
+}
+
+/* ===== MOBILE VIEW ===== */
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .nav-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+
+  .nav-icons {
+    display: none;
+  }
+
+  /* Search expand LEFT */
+   .search-container.expand {
+    grid-column: 1 / -1;
+  }
+
+  .logo.hide {
+    display: none;
+  }
+}
+
+/* ===== MOBILE BOTTOM NAV ===== */
+.mobile-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-around;
+    padding: 0.45rem 0;
+    z-index: 999;
+  }
+
+  .mobile-bottom-nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .mobile-bottom-nav span {
+    display: block;
+    font-size: 0.7rem;
+  }
+}

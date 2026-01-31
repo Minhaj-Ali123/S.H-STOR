@@ -1,0 +1,53 @@
+<!-- TOP NAVBAR -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- TOP NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+
+    <!-- LOGO -->
+    <div class="logo">S.H Store</div>
+
+    <!-- SEARCH -->
+    <div class="search-container">
+      <input type="text" class="search-bar" placeholder="Search products...">
+      <button class="search-btn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+
+    <!-- ICONS -->
+    <div class="nav-icons">
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="#"><i class="fa-regular fa-user"></i></a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- MOBILE BOTTOM NAV -->
+<div class="mobile-bottom-nav">
+  <a href="#"><i class="fa-solid fa-house"></i><span>Home</span></a>
+  <a href="#"><i class="fa-solid fa-store"></i><span>Shop</span></a>
+  <a href="#"><i class="fa-solid fa-cart-shopping"></i><span>Cart</span></a>
+  <a href="#"><i class="fa-regular fa-user"></i><span>Account</span></a>
+</div>
+
+<script>
+const searchBar = document.querySelector('.search-bar');
+const logo = document.querySelector('.logo');
+const searchContainer = document.querySelector('.search-container');
+
+searchBar.addEventListener('focus', () => {
+  logo.classList.add('hide');
+  searchContainer.classList.add('expand');
+});
+
+searchBar.addEventListener('blur', () => {
+  logo.classList.remove('hide');
+  searchContainer.classList.remove('expand');
+});
+
+
+</script>

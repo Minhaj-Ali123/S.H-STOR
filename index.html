@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopHub - Modern Ecommerce Store</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="footer.css">
+
+</head>
+<body>
+    <!-- Navbar Component -->
+    <div id="navbar-container"></div>
+
+    <!-- Hero Section with Carousel -->
+    <section class="hero">
+        <div class="carousel">
+            <div class="carousel-track">
+                <div class="carousel-slide">
+                    <img class="carousel-image" src="images/laptop.jpg" alt="Laptop">
+                    <div class="hero-content">
+                        <h1>Welcome to ShopHub</h1>
+                        <p>Discover amazing products at unbeatable prices. Your one-stop shop for everything you need!</p>
+                        <a href="#products" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img class="carousel-image" src="images/headphones.jpg" alt="Headphones">
+                    <div class="hero-content">
+                        <h1>Summer Sale 2026</h1>
+                        <p>Up to 50% off on selected items. Limited time offer - Don't miss out!</p>
+                        <a href="#products" class="btn btn-primary">Explore Deals</a>
+                    </div>
+                </div>
+                <div class="carousel-slide">
+                    <img class="carousel-image" src="images/fashion.jpg" alt="Fashion">
+                    <div class="hero-content">
+                        <h1>New Arrivals</h1>
+                        <p>Check out our latest collection of trending products just for you!</p>
+                        <a href="#products" class="btn btn-primary">View Collection</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="carousel-indicators">
+            <div class="indicator active" data-slide="0"><img src="images/laptop.jpg" alt="thumb" style="width:48px;height:32px;object-fit:cover;border-radius:6px"></div>
+            <div class="indicator" data-slide="1"><img src="images/headphones.jpg" alt="thumb" style="width:48px;height:32px;object-fit:cover;border-radius:6px"></div>
+            <div class="indicator" data-slide="2"><img src="images/fashion.jpg" alt="thumb" style="width:48px;height:32px;object-fit:cover;border-radius:6px"></div>
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn" id="prevBtn">‹</button>
+            <button class="carousel-btn" id="nextBtn">›</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <img class="category-icon-img" src="images/fashion.jpg" alt="Fashion">
+                <h3>Fashion</h3>
+                <p>Trendy clothing & accessories</p>
+            </div>
+            <div class="category-card">
+                <img class="category-icon-img" src="images/electronics.jpg" alt="Electronics">
+                <h3>Electronics</h3>
+                <p>Latest tech gadgets</p>
+            </div>
+            <div class="category-card">
+                <img class="category-icon-img" src="images/home.jpg" alt="Home">
+                <h3>Home & Living</h3>
+                <p>Decor & essentials</p>
+            </div>
+            <div class="category-card">
+                <img class="category-icon-img" src="images/running shoes.jpg" alt="Sports">
+                <h3>Sports</h3>
+                <p>Fitness & outdoor gear</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be dynamically loaded -->
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>Stay Updated!</h2>
+        <p>Subscribe to our newsletter for exclusive deals and updates</p>
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+            <button type="submit" class="btn btn-subscribe">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+<div id="footer-container"></div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
